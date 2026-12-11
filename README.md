@@ -1,4 +1,4 @@
-# Her Own Boss skills
+# recreate-skill
 
 Claude Code skills for Her Own Boss / Daniella content (personal, not First Chair).
 
