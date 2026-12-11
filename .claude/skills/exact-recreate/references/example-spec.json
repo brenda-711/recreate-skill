@@ -1,0 +1,10 @@
+{"slug": "lockin", "title": "lock in", "ref": "ref/DgoBh6RiEuD/reel.mp4",
+ "cuts": [0, 1.80, 3.47, 5.14, 6.85],
+ "shots": [{"clip": "clips/src/763ded81ef44440986495a95aab47f72.mov", "at": 0.2},
+           {"clip": "clips/src/IMG_3478.MOV", "at": 0.2},
+           {"clip": "clips/src/IMG_3198.MOV", "at": 0.2},
+           {"clip": "clips/src/IMG_9980.MOV", "at": 3.0}],
+ "text": [{"lines": ["emailed 50 brands.", "4 said yes.", "$5,000 per deal.", "$20,000 made sitting", "in my house.", "", "lock in."],
+           "font": "~/Downloads/fc-tiktok-staging/TikTokSans-Medium.ttf", "size": 62, "color": [248, 243, 171],
+           "pitch": 81.4, "y": 960, "valign": "center"}],
+ "audio": {"file": "ref/DgoBh6RiEuD/reel.mp4", "start": 0}}
